@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>ADGet</title>
+  </head>
+  <body>
+    <header>
+      <div class="logo">ADGet</div>
+      <nav>
+        <ul>
+          <li>
+            <i class="fa-solid fa-house"></i>
+            Home
+          </li>
+          <li>
+            <i class="fa-solid fa-magnifying-glass"></i>
+            Produto
+          </li>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            Contatos
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="container">
+      <div class="tech-circulos">
+        <div class="circulos"></div>
+        <div class="circulos"></div>
+        <div class="circulos"></div>
+      </div>
+
+      <div class="list">
+        <div class="item active">
+          <div class="product-img">
+            <img src="./img/watch.png" alt="watch" />
+          </div>
+          <div class="content">
+            <p class="product-tag">Novo Lançamento</p>
+            <p class="product-name">Apple Watch</p>
+            <p class="description">Novo Apple Watch Series 10</p>
+            <button class="btn">Saiba Mais</button>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="product-img">
+            <img src="./img/airpod.png" alt="airpod" />
+          </div>
+          <div class="content">
+            <p class="product-tag">Promoção</p>
+            <p class="product-name">Air Pod</p>
+            <p class="description">Aproveite a promoção do Air Pod</p>
+            <button class="btn">Saiba Mais</button>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="product-img">
+            <img src="./img/vision.png" alt="vision" />
+          </div>
+          <div class="content">
+            <p class="product-tag">Tecnologia que surpreende</p>
+            <p class="product-name">Viseira</p>
+            <p class="description">Novas viseiras 2025</p>
+            <button class="btn">Saiba Mais</button>
+          </div>
+        </div>
+      </div>
+      <div class="arrows">
+        <button class="arrow-btn" id="prev">
+          <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <button class="arrow-btn" id="next">
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+      <div class="indicators">
+        <div class="numbers">01</div>
+        <div class="dots">
+          <div class="dot active"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+        </div>
+      </div>
+    </main>
+  </body>
+  <script src="./js/script.js"></script>
+</html>
